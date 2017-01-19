@@ -11,10 +11,10 @@ The definitions are:
 If you are using Daydream with Rift or Vive emulation, then your definitions are "FAKE DAYDREAM" and either "RIFT" or "STEAM_VR".
 
 Example:
-`#if RIFT`
-`Debug.Log("This will only execute on Rift.");`
-`#elif DAYDREAM || GEAR_VR`
-`Debug.Log("This will only execute on Daydream and Gear VR.");`
-`#elif FAKE_DAYDREAM && STEAM_VR`
-`Debug.Log("This will only execute when emulating Daydream with Steam VR.`
-`#endif`
+     `#if RIFT`
+     `Debug.Log("This will only execute on Rift.");`
+     `#elif DAYDREAM || GEAR_VR`
+     `Debug.Log("This will only execute on Daydream and Gear VR.");`
+     `#elif FAKE_DAYDREAM && STEAM_VR`
+     `Debug.Log("This will only execute when emulating Daydream with Steam VR.`
+     `#endif`
