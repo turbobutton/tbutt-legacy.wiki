@@ -1,6 +1,6 @@
 # First Time Installation
 ## Requirements
-You must be running Unity 5.6 or newer, OR the [Daydream Technical Preview 5.4 GVR13](https://unity3d.com/partners/google/daydream) or newer.
+You must be running Unity 5.6 or newer, OR Unity [Daydream Technical Preview 5.4 GVR13](https://unity3d.com/partners/google/daydream) or newer.
 ## Install Platform Plugins as Usual
 1. Import the plugins for each platform that you wish to support. TButt currently supports the following platforms:
 Platform | SDK / Plugin
