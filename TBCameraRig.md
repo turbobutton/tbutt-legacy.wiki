@@ -4,11 +4,11 @@ A universal camera rig for multiplatform VR games that syncs settings across the
 ## Dependencies
 None.
 
-![Example of TBCameraRig's filled inspector](http://turbo-button.com/wiki/images/tbcamerarig_inspector.jpg)
-
 # Usage
 ## Initial Setup
-Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Oculus Rift, or Gear VR, drag the camera prefabs that came with the plugins for those platforms in the given fields in TBCameraRig's inspector (such as OVRCameraRig or [CameraRig]).
+Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Oculus Rift, or Gear VR, drag the camera prefabs that came with the plugins for those platforms in the given fields in TBCameraRig's inspector (such as OVRCameraRig or [CameraRig]). Example of the filled out inspector is below:
+
+![Example of TBCameraRig's filled inspector](http://turbo-button.com/wiki/images/tbcamerarig_inspector.jpg)
 
 ## Changing Basic Camera Settings
 Whenever you want to change camera settings, change them on `TBCameraRig` in the inspector or `TBCameraRig.instance` in code. Its properties (background color, culling mask, near clip, far clip, etc) are named to match the properties in Unity's standard Camera class.
