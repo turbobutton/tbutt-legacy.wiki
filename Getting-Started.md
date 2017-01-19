@@ -16,5 +16,7 @@ You must be running Unity 5.6 or newer, OR Unity [Daydream Technical Preview 5.4
 
 2. Import the TButt unitypackage into your project.
 3. You'll see a new "Turbo Button" dropdown on your menu bar. Go to "Turbo Button -> Build Settings..." to set your target platform.
-4. Setup any features you wish to use, such as:
-* TBCameraRig
+4. That's it!
+
+## What Next?
+* Setup [TBCameraRig](TBCameraRig).
