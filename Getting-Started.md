@@ -1,9 +1,17 @@
-#Getting Started#
+# First Time Installation
+## Requirements
+You must be running Unity 5.6 or newer, OR the [Daydream Technical Preview 5.4 GVR13](https://unity3d.com/partners/google/daydream) or newer.
+## Install Platform Plugins as Usual
+1. Import the plugins for each platform that you wish to support. TButt currently supports the following platforms:
+Platform | SDK / Plugin
+-------- | ---
+Oculus Rift | [Oculus Utilities for Unity](https://developer3.oculus.com/downloads/)
+Steam VR    | [Steam VR Plugin](https://www.assetstore.unity3d.com/en/#!/content/32647)
+PSVR | Must have Unity PS4 module installed
+Gear VR | [Oculus Utilities for Unity](https://developer3.oculus.com/downloads/)
+Cardboard | [Google VR SDK for Unity](https://github.com/googlevr/gvr-unity-sdk/)
+Daydream  |  [Google VR SDK for Unity](https://github.com/googlevr/gvr-unity-sdk/)
 
 1. Import the TButt unitypackage into your project.
-2. On the menu bar, go to "Turbo Button -> Build Settings..."
-3. Set your target platform. Import the platform's SDK if you haven't already (such as Oculus Utilities for Unity or the Steam VR plugin).
-4. Drag the TBCameraRig prefab into your scene.
-5. Assign the usual Oculus and Steam VR camera prefabs if you plan to build to those platforms.
-6. That's it! TBCameraRig will now create the correct camera prefab based on your target platform, and you won't ever have to swap it out in your scene.
+2. You'll see a new "Turbo Button" dropdown on your menu bar. Go to "Turbo Button -> Build Settings..."
 
