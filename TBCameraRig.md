@@ -17,8 +17,10 @@ TBCameraRig.instance.backgroundColor = Color.black;
 TBCameraRig.instance.farClipPlane = 200;
 ```
 
-### Positioning and Rotation
-In tracking space, `TBCameraRig` transform will always be located on the floor in the center of your tracking space. and orientation of the tracking volume. `TBCenter` represents the position and rotation of the VR headset.
+### Standing vs Sitting
+**For standing or room scale experiences**, set "Is Standing Experience" to true in the inspector. This will cause your tracking space to be created at `TBCameraRig`'s position and orientation, with the Y position representing the floor of the tracking space. Move `TBCameraRig` to move the entire tracking space.
+
+**For sitting experiences**, set "Is Standing Experience" to false in the inspector to make `TBCameraRig`'s position and orientation be exactly where the camera will spawn. Move `TBCameraRig` to move the camera.
 
 # Important Functions
 ## TBCenter
