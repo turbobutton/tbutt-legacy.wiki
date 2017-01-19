@@ -4,6 +4,12 @@ You must be running Unity 5.6 or newer, OR Unity [Daydream Technical Preview 5.4
 
 ## Install Platform Plugins as Usual
 1. Import the plugins for each platform that you wish to support. TButt currently supports the following platforms:  
+Item     | Value
+-------- | ---
+Computer | $1600
+Phone    | $12
+Pipe     | $1
+
 Platform    | SDK / Plugin
 ------------| ------------
 Oculus Rift | [Oculus Utilities for Unity](https://developer3.oculus.com/downloads/)
