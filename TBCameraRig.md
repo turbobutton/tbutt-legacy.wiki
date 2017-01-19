@@ -1,5 +1,8 @@
 ## Description
-##
+A universal camera rig for multiplatform VR games that gives you access to all the features of each platform.
+
+## Dependencies
+None.
 
 ## Related Functions and Classes
 ### TBCenter
