@@ -4,7 +4,7 @@ A universal camera rig for multiplatform VR games that syncs settings across the
 ## Dependencies
 None.
 
-![](http://turbo-button.com/wiki/images/tbcamerarig_inspector.jpg)
+![Example of TBCameraRig's filled inspector](http://turbo-button.com/wiki/images/tbcamerarig_inspector.jpg)
 
 # Usage
 ## Initial Setup
