@@ -15,5 +15,6 @@ You must be running Unity 5.6 or newer, OR Unity [Daydream Technical Preview 5.4
     Daydream    |  [Google VR SDK for Unity](https://github.com/googlevr/gvr-unity-sdk/)
 
 2. Import the TButt unitypackage into your project.
-2. You'll see a new "Turbo Button" dropdown on your menu bar. Go to "Turbo Button -> Build Settings..."
-
+3. You'll see a new "Turbo Button" dropdown on your menu bar. Go to "Turbo Button -> Build Settings..." to set your target platform.
+4. Setup any features you wish to use, such as:
+* TBCameraRig
