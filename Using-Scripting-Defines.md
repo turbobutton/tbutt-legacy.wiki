@@ -8,7 +8,7 @@ The definitions are:
 * MORPHEUS
 * CARDBOARD
 
-|                  | ASCII                        | HTML              |
+|                  | Platform                        | Define |
  ----------------- | ---------------------------- | ------------------
 | Single backticks | `'Isn't this fun?'`            | 'Isn't this fun?' |
 | Quotes           | `"Isn't this fun?"`            | "Isn't this fun?" |
