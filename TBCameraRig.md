@@ -1,3 +1,4 @@
+# TBCameraRig
 ## Description
 A universal camera rig for multiplatform VR games that syncs settings across the camera prefabs from each platform's SDK.
 
@@ -7,6 +8,7 @@ None.
 ## Usage
 Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Oculus Rift, or Gear VR, drag the camera prefabs that came with the plugins for those platforms in the given fields in TBCameraRig's inspector (such as OVRCameraRig or [CameraRig]).
 
+### Changing Basic Camera Settings
 Whenever you want to change camera settings, change them on `TBCameraRig` in the inspector or `TBCameraRig.instance` in code. Its properties (background color, culling mask, near clip, far clip, etc) are named to match the properties in Unity's standard Camera class.
 
 Example usage:
@@ -14,9 +16,6 @@ Example usage:
 TBCameraRig.instance.backgroundColor = Color.black;
 TBCameraRig.instance.farClipPlane = 200;
 ```
-
-### Standard Camera
-For platforms that use the Unity native camera, the `StandardCamera` child of `TBCameraRig` will be used. This camera is also used as a preview for the Game window in the editor for all platforms.
 
 ### Positioning and Rotation
 In tracking space, `TBCameraRig` transform will always be located on the floor in the center of your tracking space. and orientation of the tracking volume. `TBCenter` represents the position and rotation of the VR headset.
@@ -33,7 +32,8 @@ void Start()
 }
 ```
 
-***
+## Standard Camera
+For platforms that use the Unity native camera, the `StandardCamera` child of `TBCameraRig` will be used. This camera is also used as a preview for the Game window in the editor for all platforms. `StandardCamera` will be automatically destroyed at runtime if it is not used by your target platform.
 
 ## TBScreenshotCamera
 `TBScreenshotCamera` is an optional editor tool that simplifies the creation of 2D screenshots by spawning a 2D camera that matches the settings of `TBCameraRig`. Note that it is not referenced in builds, so there is no performance cost associated with leaving it in your project.
