@@ -30,7 +30,7 @@ All other platforms    | `TBCameraRig`'s Y position + Uncalibrated Camera Height
 **For sitting experiences**, set "Is Standing Experience" to false in the inspector to make `TBCameraRig`'s position and orientation be exactly where the camera will spawn. Move `TBCameraRig` to move the camera. Any preset floor calibration settings for platforms will be ignored.
 
 ## TBCenter
-`TBCenter` is a transform that gets created at runtime and parented to the camera so that it matches the rotation and position of the player's head on every platform. If you have things that you normally keep parented to the camera prefabs that come with each SDK, parent them to `TBCenter` at runtime instead.
+`TBCenter` is a transform that represents the position and rotation of the player's head on every platform. If you have things that you normally keep parented to the camera prefabs that come with each SDK, parent them to `TBCenter` at runtime instead. If you want to billboard something to the camera, billboard it to `TBCenter`.
 
 Example usage:
 ```
