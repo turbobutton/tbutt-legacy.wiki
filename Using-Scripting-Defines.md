@@ -8,11 +8,11 @@ The definitions are:
 * MORPHEUS
 * CARDBOARD
 
-|                  | Platform                        | Define |
- ----------------- | ---------------------------- | ------------------
-| Single backticks | `'Isn't this fun?'`            | 'Isn't this fun?' |
-| Quotes           | `"Isn't this fun?"`            | "Isn't this fun?" |
-| Dashes           | `-- is en-dash, --- is em-dash` | -- is en-dash, --- is em-dash |
+| Platform         | Platform         
+ ----------------- | --------------- | 
+| Oculus Rift      | RIFT            |
+| Gear VR          | `"Isn't this fun?"`            | 
+|            | `-- is en-dash, --- is em-dash` |
 
 If you are using Daydream with Rift or Vive emulation, then your definitions are "FAKE DAYDREAM" and either "RIFT" or "STEAM_VR".
 
