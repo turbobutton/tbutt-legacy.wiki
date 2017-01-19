@@ -16,4 +16,5 @@ void Start()
 or
 * Drag the `TBScreenshotCamera` into the "ScreenshotCamera" field in `TBCameraRig`'s inspector
 
-> Note: if you do both of the above steps, the TBScreenshotCamera in your scene will be used.
+#### Usage
+Select `TBScreenshotCamera` at runtime either by clicking on its GameObject in the hierarchy or clicking the button in `TBCameraRig`'s inspector.
