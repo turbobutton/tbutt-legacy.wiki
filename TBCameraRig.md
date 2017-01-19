@@ -9,7 +9,7 @@ Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Ocu
 
 Whenever you want to change camera settings, change them on `TBCameraRig` in the inspector or `TBCameraRig.instance` in code. Its properties (background color, culling mask, near clip, far clip, etc) are named to match the properties in Unity's standard Camera class.
 
-## Standard Camera
+### Standard Camera
 For platforms that use the Unity native camera, the `StandardCamera` child of `TBCameraRig` will be used. This camera is also used as a preview for the Game window in the editor for all platforms.
 
 ## Related Functions and Classes
