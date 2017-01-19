@@ -19,4 +19,4 @@ You must be running Unity 5.6 or newer, OR Unity [Daydream Technical Preview 5.4
 4. That's it!
 
 ## What Next?
-* Setup [TBCameraRig](TBCameraRig).
+* Setup [TBCameraRig](TBCameraRig)
