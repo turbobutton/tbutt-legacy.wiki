@@ -9,8 +9,10 @@ void Start()
 }
 ```
 
+***
+
 ### TBScreenshotCamera
-`TBScreenshotCamera` is an optional editor tool that simplifies the creation of 2D screenshots by spawning a 2D camera that matches the settings of `TBCameraRig`.
+`TBScreenshotCamera` is an optional editor tool that simplifies the creation of 2D screenshots by spawning a 2D camera that matches the settings of `TBCameraRig`. Note that it is not referenced in builds, so there is no performance cost associated with leaving it in your project.
 #### Setup
 * Place the `TBScreenshotCamera` prefab anywhere in your scene  
 or
