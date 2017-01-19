@@ -9,11 +9,20 @@ Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Ocu
 
 Whenever you want to change camera settings, change them on `TBCameraRig` in the inspector or `TBCameraRig.instance` in code. Its properties (background color, culling mask, near clip, far clip, etc) are named to match the properties in Unity's standard Camera class.
 
+Example usage:
+```
+TBCameraRig.instance.backgroundColor = Color.black;
+TBCameraRig.instance.farClipPlane = 200;
+```
+
 ### Standard Camera
 For platforms that use the Unity native camera, the `StandardCamera` child of `TBCameraRig` will be used. This camera is also used as a preview for the Game window in the editor for all platforms.
 
-## Related Functions and Classes
-### TBCenter
+### Positioning and Rotation
+In tracking space, `TBCameraRig` transform will always be located on the floor in the center of your tracking space. and orientation of the tracking volume. `TBCenter` represents the position and rotation of the VR headset.
+
+# Important Functions
+## TBCenter
 `TBCenter` is a transform that gets created at runtime and parented to the camera so that it matches the rotation and position of the player's head on every platform. If you have things that you normally keep parented to the camera prefabs that come with each SDK, parent them to `TBCenter` at runtime instead.
 
 Example usage:
@@ -26,7 +35,7 @@ void Start()
 
 ***
 
-### TBScreenshotCamera
+## TBScreenshotCamera
 `TBScreenshotCamera` is an optional editor tool that simplifies the creation of 2D screenshots by spawning a 2D camera that matches the settings of `TBCameraRig`. Note that it is not referenced in builds, so there is no performance cost associated with leaving it in your project.
 #### Setup
 * Place the `TBScreenshotCamera` prefab anywhere in your scene  
