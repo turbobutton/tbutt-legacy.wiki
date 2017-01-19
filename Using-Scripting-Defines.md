@@ -10,11 +10,14 @@ The definitions are:
 
 | Platform         | Platform         
  ----------------- | --------------- | 
-| Oculus Rift      | RIFT            |
-| Gear VR          | `"Isn't this fun?"`            | 
-|            | `-- is en-dash, --- is em-dash` |
+| Oculus Rift      | `RIFT`          |
+| Steam VR (Vive)  | `STEAM_VR`      |
+| PlayStation VR   | `MORPHEUS`      |
+| Gear VR          | `GEAR_VR`       |
+| Daydream         | `DAYDREAM`      |
+| Cardboard        | `CARDBOARD`     |
 
-If you are using Daydream with Rift or Vive emulation, then your definitions are "FAKE DAYDREAM" and either "RIFT" or "STEAM_VR".
+If you are using Daydream with Rift or Vive emulation, then your definitions are `FAKE DAYDREAM` and either `RIFT` or `STEAM_VR`.
 
 Example:
 `     #if RIFT`
