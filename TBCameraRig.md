@@ -5,7 +5,9 @@ A universal camera rig for multiplatform VR games that syncs settings across the
 None.
 
 ## Usage
-None.
+Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Oculus Rift, or Gear VR, drag the camera prefabs that came with the plugins for those platforms in the given fields in TBCameraRig's inspector (such as OVRCameraRig or [CameraRig]).
+
+Whenever you want to change camera settings, change them on `TBCameraRig` in the inspector or `TBCameraRig.instance` in code.
 
 ## Related Functions and Classes
 ### TBCenter
