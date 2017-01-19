@@ -15,3 +15,5 @@ void Start()
 * Place the `TBScreenshotCamera` prefab anywhere in your scene  
 or
 * Drag the `TBScreenshotCamera` into the "ScreenshotCamera" field in `TBCameraRig`'s inspector
+
+> Note: if you do both of the above steps, the TBScreenshotCamera in your scene will be used.
