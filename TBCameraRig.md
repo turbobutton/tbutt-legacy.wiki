@@ -17,4 +17,4 @@ or
 * Drag the `TBScreenshotCamera` into the "ScreenshotCamera" field in `TBCameraRig`'s inspector
 
 #### Usage
-Select `TBScreenshotCamera` at runtime either by clicking on its GameObject in the hierarchy or clicking the button in `TBCameraRig`'s inspector.
+In play mode, select `TBScreenshotCamera` in the hierarchy or click the button in `TBCameraRig`'s inspector. Click the "Enable Screenshot Camera" in the inspector to turn on the screenshot camera.
