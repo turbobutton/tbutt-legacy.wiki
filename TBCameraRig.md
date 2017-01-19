@@ -17,9 +17,16 @@ TBCameraRig.instance.backgroundColor = Color.black;
 TBCameraRig.instance.farClipPlane = 200;
 ```
 
-### Standing vs Sitting
-**For standing or room scale experiences**, set "Is Standing Experience" to true in the inspector. This will cause your tracking space to be created at `TBCameraRig`'s position and orientation, with the Y position representing the floor of the tracking space. Move `TBCameraRig` to move the entire tracking space.
+### Calibration
+#### Standing
+**For standing or room scale experiences**, set "Is Standing Experience" to true in the inspector. This will cause your tracking space to be created at `TBCameraRig`'s position and orientation. Move `TBCameraRig` to move the entire tracking space. The floor is calibrated in standing mode based on the platform's capabilities:
 
+Platform | Floor Position
+-------- | ---
+Oculus Rift / Steam VR | `TBCameraRig`'s Y position
+All other platforms    | `TBCameraRig`'s Y position + Uncalibrated Camera Height
+
+#### Sitting
 **For sitting experiences**, set "Is Standing Experience" to false in the inspector to make `TBCameraRig`'s position and orientation be exactly where the camera will spawn. Move `TBCameraRig` to move the camera.
 
 # Important Functions
