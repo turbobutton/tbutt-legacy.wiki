@@ -1,7 +1,10 @@
 ## Description
-A universal camera rig for multiplatform VR games that gives you access to all the features of each platform.
+A universal camera rig for multiplatform VR games that syncs settings across the camera prefabs from each platform's SDK.
 
 ## Dependencies
+None.
+
+## Usage
 None.
 
 ## Related Functions and Classes
