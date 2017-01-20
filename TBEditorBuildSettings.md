@@ -20,7 +20,20 @@ Import the plugins for each platform that you wish to support. TButt currently s
 ## Switching SDKs
 You'll see a "Turbo Button" dropdown on your menu bar after importing TButt to your project. Go to "Turbo Button -> Build Settings..." to set your target SDK.
 
+## Platform Settings
 ![TBEditorBuildSettings window](http://www.turbo-button.com/wiki/images/tbeditorbuildsettings_window.jpg)
+
+### Platform Settings
+Choose the platform you'd like to target from the dropdown.
+#### Swapping Manifests (Android Platforms Only)
+If checked, your AndroidManfiest.xml will be swapped out for the platform you've specified. The manifests are stored in the Assets/TButt/Manifests folder. This can be useful for switching between different manifests for Daydream, Gear VR, and Cardboard.
+#### Daydream Emulation (Daydream Only)
+TButt can emulate Daydream with Vive or Oculus Rift. This functionality is optional.
+| Emulation Mode           | Scripting Define
+ ----------------- | ---------------| 
+| Native           | Only looks for input from a Daydream controller, and uses Daydream camera. Use for builds.   |
+| Rift             | Uses Oculus Touch if a Daydream controller is not connected, and uses Oculus camera.         |
+| Steam VR         | Uses Vive controller if a Daydream controller is not connected, and uses Steam VR camera.    |
 
 >**Note**: This does not replace changing platforms in Unity, or Unity's Build Settings / Player Settings. This only changes platform SDKs. For example, it's possible to run in Daydream mode even when the editor is set to PC. But if you wanted to make a build for Daydream, you'd also have to switch to Android in Unity's build settings.
 
