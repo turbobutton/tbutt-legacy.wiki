@@ -10,13 +10,3 @@ TButt is [Turbo Button's](http://www.turbo-button.com) multiplatform VR framewor
 
 ### Daydream Emulation
 Use Oculus Touch or HTC Vive controllers to emulate the features of the Daydream Controller in the editor. (see [`TBDaydreamController`](TBDaydreamController))
-
-## Unity Version Compatibility 
-Platform    | Minimum Unity Version Requirement
-    ------------| ------------
-    Oculus Rift | Unity 5.4
-    Steam VR    | Unity 5.4
-    PSVR        | Unity 5.4
-    Gear VR     | Unity 5.4
-    Cardboard   | [Unity 5.4 GVR13](https://unity3d.com/partners/google/daydream) or Unity 5.6
-    Daydream    | [Unity 5.4 GVR13](https://unity3d.com/partners/google/daydream) or Unity 5.6
