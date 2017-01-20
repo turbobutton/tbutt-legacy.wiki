@@ -74,3 +74,11 @@ You can interface with `TBDaydreamController` using events instead of checking b
     `OnSwipeLeft`            | Touchpad was swiped left.
     `OnSwipeRight`           | Touchpad was swiped right.
 
+## Button Mappings
+### Daydream Controller
+Event                    | Description
+-------------------------| ------------
+`OnSwipeDown`            | Touchpad was swiped down.
+`OnSwipeUp`              | Touchpad was swiped up.
+`OnSwipeLeft`            | Touchpad was swiped left.
+`OnSwipeRight`           | Touchpad was swiped right.
