@@ -1,12 +1,16 @@
 # Overview
-A wrapper for the Daydream controller that allows you 
+A wrapper for the Daydream controller that allows you to emulate it with Oculus Touch or Steam VR (Vive) controllers in the editor or in PC builds.
 
 ## Dependencies
-None.
+Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool.
 
 # Usage
-## Initial Setup
-Import the plugins for each platform that you wish to support. TButt currently supports the following platforms:  
+## Replacing GvrController References
+Anywhere in your project that you would reference Google's `GvrController` class should be swapped out with a reference to `TBDaydreamController`. The T`BDaydreamController` equivalents are as follows:
+
+# Reference
+## Events
+You can interface with `TBDaydreamController` using events instead of checking button states in an update loop, if you prefer:
 
     Event       | Description
     ------------| ------------
@@ -18,11 +22,3 @@ Import the plugins for each platform that you wish to support. TButt currently s
     OnAppButtonUp |  App button released.
     OnAppButtonLongPress | App button released after being held for more than a second. (adjust by changing `_longAppButtonPressTime`)
     OnAppButtonShortPress | App button released in less than a second. (adjust by changing `_longAppButtonPressTime`)
-
-You'll see a "Turbo Button" dropdown on your menu bar after importing TButt to your project. Go to "Turbo Button -> Build Settings..." to set your target SDK.
-
-# Reference
-![TBEditorBuildSettings window](http://www.turbo-button.com/wiki/images/tbeditorbuildsettings_window.jpg)
-
-## Platform Settings
-Choose the platform you'd like to target from the dropdown.
