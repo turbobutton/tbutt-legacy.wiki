@@ -10,6 +10,8 @@ You must be using `TBCameraRig` in your scene.
 or
 * Drag the `TBScreenshotCamera` into the "ScreenshotCamera" field in `TBCameraRig`'s inspector
 
+![TBScreenshotCamera inspector](http://www.turbo-button.com/wiki/images/tbscreenshotcamera_inspector.jpg)
+
 ## Taking Screenshots
 In play mode, select `TBScreenshotCamera` in the hierarchy or click the button in `TBCameraRig`'s inspector. Then click the "Enable Screenshot Camera" in the inspector. Once the camera is enabled, make sure your Save Location is set in the inspector. Adjust the other options as you'd like.
 
