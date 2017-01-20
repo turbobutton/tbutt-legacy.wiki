@@ -18,3 +18,4 @@ After this setup, you can start using as many TButt features as you want.
 
 ## Recommended Next Steps
 ### Setup `TBCameraRig`
+Use the [`TBCameraRig`] in place of whatever camera you were using to automatically change cameras when you change target platforms. See the [reference](TBCameraRig) for more info.
