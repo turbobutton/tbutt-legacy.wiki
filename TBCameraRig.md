@@ -6,12 +6,22 @@ Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool
 
 # Usage
 ## Initial Setup
-Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Oculus Rift, or Gear VR, drag the camera prefabs that came with the plugins for those platforms in the given fields in TBCameraRig's inspector (such as OVRCameraRig or [CameraRig]). Example of the filled out inspector is below:
+Drag the `TBCameraRig` platform into your scene. If developing for Steam VR, Oculus Rift, or Gear VR, drag the camera prefabs that came with the plugins for those platforms in the given fields in TBCameraRig's inspector (such as OVRCameraRig or [CameraRig]).
 
+# Reference
 ![Example of TBCameraRig's filled inspector](http://turbo-button.com/wiki/images/tbcamerarig_inspector.jpg)
 
-## Changing Basic Camera Settings
-Whenever you want to change camera settings, change them on `TBCameraRig` in the inspector or `TBCameraRig.instance` in code. Its properties (background color, culling mask, near clip, far clip, etc) are named to match the properties in Unity's standard Camera class.
+## Camera Settings
+Whenever you want to change camera settings, change them on `TBCameraRig` in the inspector or `TBCameraRig.instance` in code. Its properties (background color, culling mask, near clip, far clip, etc) are named to match the properties in Unity's standard Camera class:
+
+Property | Variable
+-------- | ---
+Clear Flags | CameraClearFlag clearFlags
+Culling Mask | LayerMask cullingMask
+Background Color | Color backgroundColor
+Near Clip Plane | float nearClipPlane
+Far Clip Plane | float farClipPlane
+Use Occlusion Culling | bool useOcclusionCulling
 
 Example usage:
 ```
