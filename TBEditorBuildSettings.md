@@ -17,10 +17,9 @@ Import the plugins for each platform that you wish to support. TButt currently s
     Cardboard   | [Google VR SDK for Unity](https://github.com/googlevr/gvr-unity-sdk/)
     Daydream    |  [Google VR SDK for Unity](https://github.com/googlevr/gvr-unity-sdk/)
 
-## Switching SDKs
 You'll see a "Turbo Button" dropdown on your menu bar after importing TButt to your project. Go to "Turbo Button -> Build Settings..." to set your target SDK.
 
-## Platform Settings
+## Sections
 ![TBEditorBuildSettings window](http://www.turbo-button.com/wiki/images/tbeditorbuildsettings_window.jpg)
 
 ### Platform Settings
