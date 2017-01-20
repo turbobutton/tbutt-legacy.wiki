@@ -26,9 +26,11 @@ The controller's tracking data can be accessed with the following functions:
 
     Function                              | Description
     --------------------------------------| ------------
-    `Quaternion GetRotation()`    | Replaces `GvrController.Orientation`.
-    `Vector3 GetGyro()`  | Replaces `GvrController.Gyro`.
-    `Vector3 GetAcceleration()`  | Replaces `GvrController.Accel`.
+    `Quaternion GetRotation()`    | Replaces `GvrController.Orientation`
+    `Vector3 GetGyro()`  | Replaces `GvrController.Gyro`
+    `Vector3 GetAcceleration()`  | Replaces `GvrController.Accel`
+
+`Quaternion GetRawRotation()` works the same as `GetRotation()` on Native Daydream, but returns raw controller rotation on Vive / Touch in case you need to access it for some reason.
 
 ## Events
 You can interface with `TBDaydreamController` using events instead of checking button states in an update loop, if you prefer. Subscribe to them through `TBDaydreamController.instance`.
