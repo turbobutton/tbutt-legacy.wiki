@@ -2,7 +2,7 @@
 A universal camera rig for multiplatform VR games that syncs settings across the camera prefabs from each platform's SDK.
 
 ## Dependencies
-None.
+Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool.
 
 # Usage
 ## Initial Setup
