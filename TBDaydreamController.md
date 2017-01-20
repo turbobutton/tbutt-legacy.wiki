@@ -35,7 +35,6 @@ The controller's tracking data can be accessed with the following functions:
 `Quaternion GetRawRotation()` works the same as `GetRotation()` on Native Daydream, but returns raw controller rotation on Vive / Touch in case you need to access it for some reason.
 
 ### Example Implementation
-The following block of code is shown in its original `GvrController` form, followed by a version converted to `TBDaydreamController` references.
 #### `GvrController` references in code
 ```
 if(GvrController.ClickButtonUp)
