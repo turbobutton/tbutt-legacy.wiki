@@ -34,14 +34,14 @@ The controller's tracking data can be accessed with the following functions:
 ## Events
 You can interface with `TBDaydreamController` using events instead of checking button states in an update loop, if you prefer. Subscribe to them through `TBDaydreamController.instance`.
 
-    Event       | Description
-    ------------| ------------
-    `OnTouchUp`   | Finger was raised off touchpad.
-    `OnTouchDown` | Finger was placed on touchpad.
-    `OnClickButtonDown`  | Touchpad click button was pressed.
-    `OnClickButtonUp`     | Touchpad click button was released.
-    `OnAppButtonDown` | App button was pressed.
-    `OnAppButtonUp` |  App button was released.
-    `OnAppButtonLongPress` | App button was released after being held for more than a second. (adjust by changing `_longAppButtonPressTime`)
-    `OnAppButtonShortPress` | App button was released in less than a second. (adjust by changing `_longAppButtonPressTime`)
+    Event                    | Description
+    -------------------------| ------------
+    `OnTouchUp`              | Finger was raised off touchpad.
+    `OnTouchDown`            | Finger was placed on touchpad.
+    `OnClickButtonDown`      | Touchpad click button was pressed.
+    `OnClickButtonUp`        | Touchpad click button was released.
+    `OnAppButtonDown`        | App button was pressed.
+    `OnAppButtonUp`          | App button was released.
+    `OnAppButtonLongPress`   | App button was released after being held for more than a second. (adjust by changing `_longAppButtonPressTime`)
+    `OnAppButtonShortPress`  | App button was released in less than a second. (adjust by changing `_longAppButtonPressTime`)
 
