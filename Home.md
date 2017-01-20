@@ -2,7 +2,10 @@
 Welcome to the TButt Wiki. See the [Getting Started](Getting-Started) section for setup instructions.
 
 ##Overview
-TButt is [Turbo Button's](http://www.turbo-button.com) multiplatform VR framework for Unity. It is designed to simplify targeting different platforms out of a single project, or even to just make things easier when team members need to use different headsets during development.
+TButt is [Turbo Button's](http://www.turbo-button.com) multiplatform VR framework for Unity. It is a wrapper for popular VR plugins and SDKs that allows your project to seamlessly work across multiple platforms, either for release or for development.
+
+### Why?
+While making mobile VR games, some members of our team had access to Rift and others had access to Vive. We wanted everyone to be able to use their headset and controllers in the editor during development, no matter what platform we were targeting. It also allowed us to check compatibility with all of our target platforms throughout development.
 
 ## Features
 ### Universal Camera Rig
