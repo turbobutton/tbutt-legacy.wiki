@@ -45,7 +45,7 @@ if (GvrController.IsTouching)
 Debug.Log("Matching controller's rotation...");
 transform.rotation = GvrController.Orientation;
 ```
-#### `TBDaydreamController` references in code
+#### Replaced with references to `TBDaydreamController`
 ```
 if (TBDaydreamController.GetButtonUp(TBAVRInputType.ClickButton))
      Debug.Log("Click button was released!");
