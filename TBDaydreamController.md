@@ -9,7 +9,7 @@ Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool
 Anywhere in your project that you would reference a function in Google's `GvrController` class should be swapped out with a reference to a function in `TBDaydreamController`.
 
 ### Why doesn't it use the [TBTrackedController](TBTrackedController) system?
-Because Daydream is a one-handed controller without positional tracking, it's best to design separate controls for it if you plan on supporting it alongside other platforms. `TBDaydreamController` is meant for people developing for Daydream who just want to use Vive / Touch controllers for quick testing during development. 
+Because Daydream uses a one-handed controller without positional tracking, it's best to design separate controls for it if you plan on supporting it alongside other platforms. `TBDaydreamController` is meant for people developing for Daydream who just want to use Vive / Touch controllers for quick testing during development. 
 
 # Reference
 ## Input Functions
