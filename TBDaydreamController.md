@@ -34,6 +34,27 @@ The controller's tracking data can be accessed with the following functions:
 
 `Quaternion GetRawRotation()` works the same as `GetRotation()` on Native Daydream, but returns raw controller rotation on Vive / Touch in case you need to access it for some reason.
 
+### Example Implementation
+#### `GvrController` references in code
+```
+if(GvrController.ClickButtonUp)
+     Debug.Log("Click button was released!");
+if (GvrController.IsTouching)
+      Debug.Log("Touchpad is being touched!");
+
+Debug.Log("Matching controller's rotation...");
+transform.rotation = GvrController.Orientation;
+```
+#### `TBDaydreamController` references in code
+```
+if (TBDaydreamController.GetButtonUp(TBAVRInputType.ClickButton))
+     Debug.Log("Click button was released!");
+if (TBDaydreamController.GetButton(TBAVRInputType.Touchpad))
+     Debug.Log("Touchpad is being touched!");
+
+Debug.Log("Matching controller's rotation...");
+transform.rotation = TBDaydreamController.GetRotation();
+```
 ## Events
 You can interface with `TBDaydreamController` using events instead of checking button states in an update loop, if you prefer. Subscribe to them through `TBDaydreamController.instance`.
 
