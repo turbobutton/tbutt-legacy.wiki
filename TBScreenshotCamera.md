@@ -1,8 +1,8 @@
 # Overview
-An optional editor tool that simplifies the creation of 2D screenshots by spawning a 2D camera that matches the settings of `TBCameraRig`.
+An optional editor tool that simplifies the creation of 2D screenshots by spawning a 2D camera that matches the settings of [`TBCameraRig`](TBCameraRig).
 
 ## Dependencies
-You must be using `TBCameraRig` in your scene.
+You must be using [`TBCameraRig`](TBCameraRig) in your scene.
 
 # Usage
 ## Setup
