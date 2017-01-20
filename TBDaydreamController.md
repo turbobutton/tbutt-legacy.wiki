@@ -24,8 +24,8 @@ Check if buttons are being pressed by passing a `TBAVRInputType` (`ClickButton`,
 
 The controller's tracking data can be accessed with the following functions:
 
-    Function       | Description
-    ------------| ------------
+    Function                              | Description
+    --------------------------------------| ------------
     `Quaternion GetRotation()`    | Replaces `GvrController.Orientation`. (if using Vive / Touch, this is rotation multipled by the calibration offset)
     `Quaternion GetRawRotation()` | Same as "GetRotation()" on Native Daydream, but returns raw controller rotation on Vive / Touch in case you need to access it for some reason.
     `Vector3 GetGyro()`  | Replaces `GvrController.Gyro`.
