@@ -6,10 +6,10 @@ TButt is [Turbo Button's](http://www.turbo-button.com) multiplatform VR framewor
 
 ## Features
 ### Universal Camera Rig
-'TBCameraRig' will pull in the correct camera for your target platform at runtime, and apply settings to it so you only ever have to change camera settings in one place.
+[`TBCameraRig`](TBCameraRig) will pull in the correct camera for your target platform at runtime, and apply settings to it so you only ever have to change camera settings in one place.
 
 ### Daydream Emulation
-If you're developing for Daydream, run your input through 'TBDaydreamController' to emulate the Daydream Controller's features with Oculus Touch or HTC Vive controllers in the editor. It will still use native input when running on-device.
+If you're developing for Daydream, run your input through `TBDaydreamController`(TBDaydreamController) to emulate the Daydream Controller's features with Oculus Touch or HTC Vive controllers in the editor. It will still use native input when running on-device.
 
 ## Unity Version Compatibility 
 Platform    | Minimum Unity Version Requirement
