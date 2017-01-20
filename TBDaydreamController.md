@@ -80,7 +80,7 @@ AVRInput                 | Oculus Touch
 -------------------------| ------------
 `ClickButton`            | Joystick button, "A", or "X"
 `AppButton`              | "B" or "Y"
-`Touchpad`               | Touching joystick, "A" or "X"
+`Touchpad`               | Touch joystick, "A" or "X"
 
 ### HTC Vive
 AVRInput                 | HTC Vive
