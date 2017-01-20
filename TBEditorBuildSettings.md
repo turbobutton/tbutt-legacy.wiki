@@ -6,7 +6,7 @@ None.
 
 # Usage
 ## Initial Setup
-1. Import the plugins for each platform that you wish to support. TButt currently supports the following platforms:  
+Import the plugins for each platform that you wish to support. TButt currently supports the following platforms:  
 
     Platform    | SDK / Plugin
     ------------| ------------
@@ -17,7 +17,9 @@ None.
     Cardboard   | [Google VR SDK for Unity](https://github.com/googlevr/gvr-unity-sdk/)
     Daydream    |  [Google VR SDK for Unity](https://github.com/googlevr/gvr-unity-sdk/)
 
-2. You'll see a new "Turbo Button" dropdown on your menu bar. Go to "Turbo Button -> Build Settings..." to set your target platform.
+## Switching SDKs
+You'll see a "Turbo Button" dropdown on your menu bar after importing TButt to your project. Go to "Turbo Button -> Build Settings..." to set your target SDK.
+>**Note**: This does not replace changing build target platforms in Unity, or Unity's build settings. This only changes platform SDKs. For example, it's possible to run in Daydream mode even when the editor is set to PC.
 
 ## Scripting Defines
 If you want to add your own platform-specific code, you can take advantage of the scripting defines created for each platform in the Build Settings menu.
