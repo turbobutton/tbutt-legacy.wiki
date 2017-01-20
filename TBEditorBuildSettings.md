@@ -24,12 +24,21 @@ You'll see a "Turbo Button" dropdown on your menu bar after importing TButt to y
 
 >**Note**: This does not replace changing platforms in Unity, or Unity's Build Settings / Player Settings. This only changes platform SDKs. For example, it's possible to run in Daydream mode even when the editor is set to PC. But if you wanted to make a build for Daydream, you'd also have to switch to Android in Unity's build settings.
 
+## Build Flavors
+These are optional checkboxes that toggle other scripting defines to your project. Nothing in TButt uses these by default, they're just there for convenience if you decide to use them for your own stuff. For example, we use the Demo tag to make the build have a different behavior when prepping demos for conferences.
+
+| Flavor           | Scripting Define
+ ----------------- | ---------------| 
+| Debug            | `DEBUGMODE`    |
+| Demo             | `DEMOMODE`     |
+| Release          | `RELEASE`      |
+
 ## Scripting Defines
 If your project has scripting defines in Unity's PlayerSettings, add them to the Custom Defines box.
 
 If you want to add your own platform-specific code, you can take advantage of the scripting defines created for each platform in the Build Settings menu.
 
-| Platform         | Platform         
+| Platform         | Scripting Define
  ----------------- | --------------- | 
 | Oculus Rift      | `RIFT`          |
 | Steam VR (Vive)  | `STEAM_VR`      |
