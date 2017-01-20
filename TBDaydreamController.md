@@ -13,7 +13,7 @@ Anywhere in your project that you would reference Google's `GvrController` class
 
     Function       | Description
     ------------| ------------
-    `GetButtonDown(TBAVRInputType inputType) | Finger raised off touchpad.
+    `GetButtonDown(TBAVRInputType inputType)` | Finger raised off touchpad.
     `OnTouchDown` | Finger placed on touchpad.
     `OnClickButtonDown`  | Touchpad click button pressed.
     `OnClickButtonUp`     | Touchpad click button released.
