@@ -74,11 +74,17 @@ You can interface with `TBDaydreamController` using events instead of checking b
     `OnSwipeLeft`            | Touchpad was swiped left.
     `OnSwipeRight`           | Touchpad was swiped right.
 
-## Button Mappings
-### Daydream Controller
-Event                    | Description
+## Emulator Button Mappings
+### Oculus Touch
+AVRInput                 | Oculus Touch
 -------------------------| ------------
-`OnSwipeDown`            | Touchpad was swiped down.
-`OnSwipeUp`              | Touchpad was swiped up.
-`OnSwipeLeft`            | Touchpad was swiped left.
-`OnSwipeRight`           | Touchpad was swiped right.
+`ClickButton`            | Joystick button, "A", or "X"
+`AppButton`              | "B" or "Y"
+`Touchpad`               | Touching joystick, "A" or "X"
+
+### HTC Vive
+AVRInput                 | HTC Vive
+-------------------------| ------------
+`ClickButton`            | Trackpad button
+`AppButton`              | Menu Button
+`Touchpad`               | Trackpad
