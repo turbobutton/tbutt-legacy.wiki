@@ -12,4 +12,4 @@ TButt is [Turbo Button's](http://www.turbo-button.com) multiplatform VR framewor
 Use Oculus Touch or HTC Vive controllers to emulate the features of the Daydream Controller in the editor. (see [`TBDaydreamController`](TBDaydreamController))
 
 ## Credits and Thanks
-TButt was developed by Holden Link and Nic Vasconcellos, with help from friends at Oculus, Google, and Valve.
+TButt was developed by Holden Link and Nic Vasconcellos. Special thanks to friends at Oculus, Google, and Valve.
