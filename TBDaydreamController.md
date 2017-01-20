@@ -78,9 +78,9 @@ You can interface with `TBDaydreamController` using events instead of checking b
 ### Oculus Touch
 AVRInput                 | Oculus Touch
 -------------------------| ------------
-`ClickButton`            | Joystick button, "A", or "X"
-`AppButton`              | "B" or "Y"
-`Touchpad`               | Touch joystick, "A" or "X"
+`ClickButton`            | Joystick button, A, or X
+`AppButton`              | B or Y
+`Touchpad`               | Touch joystick, A or X
 
 ### HTC Vive
 AVRInput                 | HTC Vive
