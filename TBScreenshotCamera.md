@@ -17,4 +17,4 @@ In play mode, select `TBScreenshotCamera` in the hierarchy or click the button i
 
 Manually position the camera it in the scene view like you would any camera, and hit "Take Screenshot" to take a screenshot. The *Camera Alignment* section of the inspector lets you quickly toggle the screenshot camera's transform between being a child of `TBCenter` and having no parent. The "Reset Position" and "Reset Orientation" buttons will make it match TBCenter's position or orientation. 
 
->**Tip**: Adjust `TBScreenshotCamera`'s settings in its prefab before you hit play if you want settings like the save folder to persist across sessions.
+>**Tip**: Adjust `TBScreenshotCamera`'s settings in its prefab before you hit play if you want settings like the save folder to persist across sessions. You can duplicate the prefab to make multiple presets.
