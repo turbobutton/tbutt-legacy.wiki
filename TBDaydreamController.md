@@ -68,4 +68,9 @@ You can interface with `TBDaydreamController` using events instead of checking b
     `OnAppButtonUp`          | App button was released.
     `OnAppButtonLongPress`   | App button was released after being held for more than a second. (adjust by changing `_longAppButtonPressTime`)
     `OnAppButtonShortPress`  | App button was released in less than a second. (adjust by changing `_longAppButtonPressTime`)
+    `OnSwipe`                | Passes a `TBSwipeDirection` enum for every swipe.
+    `OnSwipeDown`            | Touchpad was swiped down.
+    `OnSwipeUp`              | Touchpad was swiped up.
+    `OnSwipeLeft`            | Touchpad was swiped left.
+    `OnSwipeRight`           | Touchpad was swiped right.
 
