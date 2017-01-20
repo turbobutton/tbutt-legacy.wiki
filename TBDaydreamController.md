@@ -26,8 +26,7 @@ The controller's tracking data can be accessed with the following functions:
 
     Function                              | Description
     --------------------------------------| ------------
-    `Quaternion GetRotation()`    | Replaces `GvrController.Orientation`. (if using Vive / Touch, this is rotation multipled by the calibration offset)
-    `Quaternion GetRawRotation()` | Same as "GetRotation()" on Native Daydream, but returns raw controller rotation on Vive / Touch in case you need to access it for some reason.
+    `Quaternion GetRotation()`    | Replaces `GvrController.Orientation`.
     `Vector3 GetGyro()`  | Replaces `GvrController.Gyro`.
     `Vector3 GetAcceleration()`  | Replaces `GvrController.Accel`.
 
