@@ -10,6 +10,7 @@ Anywhere in your project that you would reference a function in Google's `GvrCon
 
 # Reference
 ## Input Functions
+### Buttons
 Check if buttons are being pressed by passing a `TBAVRInputType` (`ClickButton`, `AppButton`, or `Touchpad`) through the following button functions:
 
     Function       | Description
@@ -22,6 +23,7 @@ Check if buttons are being pressed by passing a `TBAVRInputType` (`ClickButton`,
 `GetButtonDown(TBAVRInputType.Touchpad)` will return true the frame that the touchpad was touched.  
 `GetButtonDown(TBAVRInputType.ClickButton)` will return true the frame that the touchpad's click button was pressed.
 
+### Tracking
 The controller's tracking data can be accessed with the following functions:
 
     Function                              | Description
