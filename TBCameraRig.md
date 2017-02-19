@@ -1,8 +1,8 @@
 # Overview
 A universal camera rig for multiplatform VR games that syncs settings across the camera prefabs from each platform's SDK.
 
-## Do I need this if Unity's native integration works well enough for me?
-Maybe not! But new features for each platform typically arrive in their SDKs long before the native integrations support them. And if you end up targeting a platform that Unity's native integration doesn't support, you can make it work through  `TBCameraRig` with just a few lines of code.
+## Why use this over the native Unity integration for each platform?
+New features for each platform typically arrive in their SDKs long before the native integrations support them. And if you end up targeting a platform that Unity's native integration doesn't support, you can make it work through  `TBCameraRig` with just a few lines of code.
 
 ## Dependencies
 Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool.
