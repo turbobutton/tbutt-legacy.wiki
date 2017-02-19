@@ -18,3 +18,6 @@ Use Oculus Touch or HTC Vive controllers to emulate the features of the Daydream
 
 ## Credits and Thanks
 TButt was developed by Holden Link and Nic Vasconcellos. Special thanks to friends at Oculus, Google, and Valve.
+
+### Support this Project
+Want to help support future development of TButt tools? Consider buying our games on [Daydream](https://play.google.com/store/apps/developer?id=Turbo+Button) or the [Oculus Store](https://www.oculus.com/experiences/rift/1106538986077576/). Thanks!
