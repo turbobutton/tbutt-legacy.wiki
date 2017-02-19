@@ -8,6 +8,8 @@ Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool
 
 If using Steam VR, a [`TBSteamVRDeviceManager`](TBSteamVRDeviceManager) will automatically be added to handle Steam VR controller assignment.
 
+To use in PC/Standalone, you may need to do a find and replace for the #if defs in the Google VR SDK to say `#if DAYDREAM || FAKE_DAYDREAM`.
+
 # Usage
 ## Replacing GvrController References
 Anywhere in your project that you would reference a function in Google's `GvrController` class should be swapped out with a reference to a function in `TBDaydreamController`.
