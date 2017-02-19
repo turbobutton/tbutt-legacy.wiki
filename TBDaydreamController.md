@@ -41,6 +41,13 @@ The controller's tracking data can be accessed with the following functions:
 
 `Quaternion GetRawRotation()` works the same as `GetRotation()` on Native Daydream, but returns raw controller rotation on Vive / Touch in case you need to access it for some reason.
 
+### Handedness
+You can set and access the player's handedness preference through TBDaydreamController. On device, this handedness value is automatically updated from whatever the player has set it to in Daydream Home every time your game/app receives focus from Daydream Home.
+
+ Function                              | Description
+    --------------------------------------| ------------
+    `Handedness GetHandedness()`    | Returns Handedness.Left or Handedness.Right
+
 ### Example Implementation
 #### `GvrController` references in code
 ```
