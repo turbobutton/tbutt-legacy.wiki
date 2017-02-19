@@ -4,7 +4,7 @@ A wrapper for the Daydream controller that allows you to emulate it with Oculus 
 ## Dependencies
 Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool. 
 
-If using Steam VR, a [`TBSteamVRDeviceManager`](TBSteamVRDeviceManager) will be added to handle Steam VR controller assignment.
+If using Steam VR, a [`TBSteamVRDeviceManager`](TBSteamVRDeviceManager) will automatically be added to handle Steam VR controller assignment.
 
 # Usage
 ## Replacing GvrController References
