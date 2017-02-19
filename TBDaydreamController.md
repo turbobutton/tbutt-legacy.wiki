@@ -2,7 +2,7 @@
 A wrapper for the Daydream controller that allows you to emulate it with Oculus Touch or Steam VR (Vive) controllers in the editor or in PC builds.
 
 ## Dependencies
-Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool.
+Platform must be set using [`TBEditorBuildSettings`](TBEditorBuildSettings) tool. If using Steam VR, a ['TBSteamVRDeviceManager'](TBSteamVRDeviceManager) will be added to handle Steam VR controller assignment.
 
 # Usage
 ## Replacing GvrController References
